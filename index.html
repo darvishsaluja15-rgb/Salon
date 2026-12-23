@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rich Girl Salon &amp; Academy, Moga</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Dancing+Script:wght@600&family=Jost:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fdeef2;--panel:#fff;--text:#2b1d24;--pink:#c2386a;--petal:#e8a9b8;--sign:#231b22;--signpink:#f6b8cb}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d141a;--panel:#2b1f27;--text:#f7e9ee;--pink:#ff8fb4;--petal:#7d4a5b}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:300 1.05rem/1.7 Jost,sans-serif;background:var(--bg);color:var(--text)}
+h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.15}
+h2{font-size:2.2rem;color:var(--pink);margin-bottom:1.5rem}
+a{color:var(--pink)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;padding:1rem 6vw;background:var(--sign)}
+nav a{color:var(--signpink);text-decoration:none;margin-right:1rem}
+header{background:var(--sign);color:var(--signpink);text-align:center;padding:4rem 6vw 6rem;border-radius:0 0 50% 50%/0 0 4rem 4rem}
+h1{font-size:clamp(3rem,11vw,7rem)}
+.script{font-family:'Dancing Script',cursive;font-size:2rem}
+.btn{display:inline-block;margin:1.5rem .4rem 0;padding:.8rem 1.6rem;border-radius:99px;background:var(--signpink);color:#231b22;text-decoration:none;font-weight:500}
+.btn.line{background:none;border:1px solid var(--signpink);color:var(--signpink)}
+section{padding:4rem 6vw;max-width:1100px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.5rem}
+.service{background:var(--panel);padding:3rem 1.5rem 2rem;border-radius:999px 999px 16px 16px;text-align:center;border-bottom:6px solid var(--petal)}
+.photo{aspect-ratio:4/5;border-radius:999px 999px 16px 16px;background:var(--petal);overflow:hidden;position:relative;display:grid;place-items:center;text-align:center;padding:1rem}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+footer{background:var(--sign);color:var(--signpink);text-align:center;padding:2rem}
+</style>
+</head>
+<body>
+<nav>
+  <strong style="color:#f6b8cb">Rich Girl</strong>
+  <div><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#academy">Academy</a><a href="#visit">Visit</a></div>
+</nav>
+
+<header>
+  <h1>Rich Girl</h1>
+  <p class="script">Salon &amp; Academy</p>
+  <p>Look good, feel good, always. Beauty, care and confidence in New Geeta Colony, Moga.</p>
+  <a class="btn" href="https://wa.me/917707837097?text=Hello%2C%20I%20want%20to%20book%20an%20appointment">Book on WhatsApp</a>
+  <a class="btn line" href="tel:+917707837097">Call 77078 37097</a>
+</header>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="grid">
+    <div class="service"><h3>Nail Magic</h3><p>Gel polish, nail art and nail care.</p></div>
+    <div class="service"><h3>Hair care</h3><p>Hair wash, spa and smoothing treatments.</p></div>
+    <div class="service"><h3>Skin and facials</h3><p>Cleanups and facials for fresh, glowing skin.</p></div>
+    <div class="service"><h3>Makeup</h3><p>Party and bridal looks for your big day.</p></div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>Inside the salon</h2>
+  <!-- Put your photos in an "images" folder using these file names -->
+  <div class="grid">
+    <div class="photo">Shop front<img src="images/front.jpg" alt="Salon entrance" onerror="this.remove()"></div>
+    <div class="photo">Nail station<img src="images/nails.jpg" alt="Nail station" onerror="this.remove()"></div>
+    <div class="photo">Reception<img src="images/reception.jpg" alt="Reception desk" onerror="this.remove()"></div>
+    <div class="photo">Products<img src="images/products.jpg" alt="Product shelves" onerror="this.remove()"></div>
+  </div>
+</section>
+
+<section id="academy">
+  <h2>Learn at the academy</h2>
+  <p>Want to start a career in beauty? Ask us about training in nails, hair, skin and makeup, including course length, fees and batch timings.</p>
+  <a class="btn" href="https://wa.me/917707837097?text=Hello%2C%20I%20want%20details%20about%20your%20courses">Ask about courses</a>
+</section>
+
+<section id="visit">
+  <h2>Visit us</h2>
+  <p>Street No. 10, New Geeta Colony, near Pushpa Club,<br>Bagiana Basti, Moga, Punjab 142001</p>
+  <p>Opens at 10 AM<br>Phone: <a href="tel:+917707837097">77078 37097</a>, <a href="tel:+918264936827">82649 36827</a><br>
+  <a href="https://www.instagram.com/_richgirlsalon_" target="_blank" rel="noopener">Instagram: @_richgirlsalon_</a></p>
+  <iframe title="Map" src="https://www.google.com/maps?q=Rich+Girl+Salon+%26+Academy+Moga&output=embed" style="width:100%;height:320px;border:0;border-radius:16px;margin-top:1.5rem" loading="lazy"></iframe>
+</section>
+
+<footer>© 2026 Rich Girl Salon &amp; Academy</footer>
+</body>
+</html>
